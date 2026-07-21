@@ -1,0 +1,2 @@
+*.vi linguist-language=LabVIEW
+   *.vi linguist-detectable=true
