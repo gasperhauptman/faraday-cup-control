@@ -10,7 +10,7 @@ This project drives a pneumatic linear actuator (Huntington L-2171-2) that inser
 
 - **Actuator:** Huntington L-2171-2 pneumatic linear actuator
 - **Solenoid:** Festo MSZE-3-24DC
-- **Relay driver:** Panasonic TQ2-L2-5V bistable relay, driven by NPN transistors with 1 kΩ base resistors and 1N4007 flyback diodes, switched with 20 ms pulses
+- **Relay driver:** Panasonic TQ2-L2-5V bistable relay, driven by NPN transistors with 1 kΩ base resistors and 1N4007 flyback diodes
 - **Limit switches:** B175C mini microswitches (lever actuator, SPDT)
 - **Mounts:** Custom 3D-printed limit switch mounts (split clamp design with cable clamp and bottom switch trigger clamp)
 - **Arduino:** Arduino Uno with USB-B connector to keep the connection reliable both electrically and mechanically
