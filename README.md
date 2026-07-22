@@ -27,4 +27,4 @@ This project drives a pneumatic linear actuator (Huntington L-2171-2) that inser
 
 - Flash Arduino sketch to Arduino Uno
 - Open the VI in `/labview` and select the correct VISA serial port
-- Connect actuator via solenoid (not polarity sensitive) and limit switches per `/hardware` wiring notes
+- Connect actuator via solenoid (not polarity sensitive) and limit switches per `/hardware` wiring notes and uploaded photos of wiring
